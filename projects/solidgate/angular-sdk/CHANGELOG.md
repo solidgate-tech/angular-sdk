@@ -1,3 +1,7 @@
+**1.45.0**
+
+Fixed the **ZipCode** value of the **AdditionalFieldName** enum, which was spelled with a Cyrillic "С" and is now `zipCode`, by updating `@solidgate/client-sdk-loader` to 1.45.0
+
 **1.44.0**
 
 Added **blik-recurring** to the **PayableEntity** enum, the **entity** field of the **MountedMessage** event and the **name** field of the **InteractionMessage** event by updating `@solidgate/client-sdk-loader` to 1.44.0
