@@ -1,3 +1,7 @@
+**1.46.0**
+
+Reports the **angular** loading context to the payment form on init (needs **@solidgate/client-sdk-loader** 1.46.0)
+
 **1.45.0**
 
 Fixed the **ZipCode** value of the **AdditionalFieldName** enum, which was spelled with a Cyrillic "С" and is now `zipCode`, by updating `@solidgate/client-sdk-loader` to 1.45.0
